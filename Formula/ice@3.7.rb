@@ -6,6 +6,8 @@ class IceAT37 < Formula
 
   bottle do
     root_url "https://download.zeroc.com/homebrew/bottles"
+    sha256 cellar: :any, arm64_tahoe:   "2276395ad0b97eeb04e21bfbb3c96fbcdbf97966a38e5212e79d413a3eb27e40"
+    sha256 cellar: :any, arm64_sequoia: "deefd873deffc89323bc41e2d94cf1cdd5dd440bfa82dea406b76fd8def40e31"
   end
 
   depends_on "lmdb"
