@@ -11,6 +11,7 @@ cask "icegridgui" do
     skip "Versions are managed manually"
   end
 
+  depends_on arch: :arm64
   depends_on :macos
 
   app "IceGrid GUI.app"
