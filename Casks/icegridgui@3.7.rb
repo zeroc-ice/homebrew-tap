@@ -1,6 +1,6 @@
 cask "icegridgui@3.7" do
-  version "3.7.11"
-  sha256 "4a4528be2c60becadea1ce6377cf7a3191ad50dfbc7ca7aaf2799a8f8f03db70"
+  version "3.7.12"
+  sha256 "494bc444b5f00b04fc916dddd1b9ec47d796ede54f84c23f91bcb616d27a3405"
 
   url "https://download.zeroc.com/ice/3.7/IceGridGUI-#{version}.dmg"
   name "IceGrid GUI"
@@ -11,6 +11,7 @@ cask "icegridgui@3.7" do
     skip "Versions are managed manually"
   end
 
+  depends_on arch: :arm64
   depends_on :macos
 
   app "IceGrid GUI.app"
