@@ -1,6 +1,6 @@
 cask "icegridgui@3.7" do
   version "3.7.12"
-  sha256 "494bc444b5f00b04fc916dddd1b9ec47d796ede54f84c23f91bcb616d27a3405"
+  sha256 "98e3d75702d6691ba3e2325f4e78e374651d72958b31f40c267a5b1fd0a5beb5"
 
   url "https://download.zeroc.com/ice/3.7/IceGridGUI-#{version}.dmg"
   name "IceGrid GUI"
